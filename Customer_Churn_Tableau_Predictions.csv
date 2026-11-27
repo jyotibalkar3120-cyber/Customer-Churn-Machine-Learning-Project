@@ -1,0 +1,241 @@
+CustomerID,Age,SeniorCitizen,TenureMonths,MonthlyCharges,TotalCharges,SupportTickets,ContractType,InternetService,PaymentMethod,PaperlessBilling,ActualChurn,PredictedChurn,ChurnProbability,RiskBand,ModelName,PredictionCorrect
+C00604,26,0,19,94.35,1862.2,1,One year,Fiber optic,Electronic check,No,0,0,0.4722057927018817,Medium,Logistic Regression,1
+C00586,71,1,18,109.21,1852.12,2,Month-to-month,,Electronic check,Yes,1,1,0.7845441804422633,High,Logistic Regression,1
+C00287,28,0,12,123.14,1505.82,2,One year,Fiber optic,Electronic check,Yes,0,1,0.6992436119847262,High,Logistic Regression,0
+C00583,25,0,2,51.07,104.79,0,Month-to-month,,Electronic check,Yes,0,1,0.6229564352845003,High,Logistic Regression,0
+C00623,28,0,22,77.87,1613.43,0,Month-to-month,Fiber optic,Electronic check,No,0,1,0.6092954042387965,High,Logistic Regression,0
+C00541,59,0,32,49.57,1571.78,3,Month-to-month,Fiber optic,Bank transfer,Yes,0,0,0.38364289149004466,Medium,Logistic Regression,1
+C00932,58,0,71,100.66,7130.12,2,Month-to-month,Fiber optic,Bank transfer,No,0,0,0.2791551603039262,Low,Logistic Regression,1
+C00806,63,0,10,113.51,1177.25,2,Month-to-month,Fiber optic,Electronic check,No,1,1,0.8087365725094435,High,Logistic Regression,1
+C00125,67,1,63,58.07,3492.75,1,Month-to-month,DSL,Credit card,No,0,0,0.11268739956523874,Low,Logistic Regression,1
+C00738,38,0,40,85.34,3577.63,0,Month-to-month,,Bank transfer,No,0,0,0.3683097207893316,Medium,Logistic Regression,1
+C00720,53,0,39,120.31,4683.07,1,Month-to-month,Fiber optic,Bank transfer,No,1,1,0.5266459266272849,Medium,Logistic Regression,1
+C00124,45,0,64,103.66,6425.25,2,Two year,Fiber optic,Electronic check,No,0,0,0.11293346793797772,Low,Logistic Regression,1
+C00828,70,1,69,62.78,4296.02,1,Month-to-month,DSL,Bank transfer,Yes,0,0,0.1012732805599093,Low,Logistic Regression,1
+C00711,57,0,6,26.1,150.96,3,One year,Fiber optic,Credit card,Yes,0,0,0.19705424713197509,Low,Logistic Regression,1
+C01061,62,0,2,94.83,194.82,4,Two year,DSL,Electronic check,No,0,0,0.2754687606287254,Low,Logistic Regression,1
+C00959,74,1,59,66.42,3822.73,1,Month-to-month,Fiber optic,Electronic check,No,0,0,0.316276298461886,Medium,Logistic Regression,1
+C00089,62,0,8,70.1,564.37,1,Month-to-month,Fiber optic,Electronic check,No,0,1,0.6195065122428041,High,Logistic Regression,0
+C00864,63,0,52,34.07,1768.7,3,Month-to-month,Fiber optic,Electronic check,No,0,0,0.32185312533405475,Medium,Logistic Regression,1
+C00945,26,0,27,55.85,1491.25,0,Month-to-month,DSL,Bank transfer,Yes,0,0,0.23098832976596712,Low,Logistic Regression,1
+C00256,27,0,5,34.06,160.98,1,One year,Fiber optic,Credit card,Yes,0,0,0.21104747499418358,Low,Logistic Regression,1
+C00672,54,0,15,68.98,1025.49,0,Month-to-month,DSL,Electronic check,No,1,0,0.3735117788629804,Medium,Logistic Regression,0
+C00904,69,1,10,118.69,1134.49,3,Month-to-month,Fiber optic,Electronic check,No,0,1,0.8675604095120484,High,Logistic Regression,0
+C01184,44,0,29,25.86,764.31,3,One year,Fiber optic,Credit card,No,0,0,0.14272384211384315,Low,Logistic Regression,1
+C01060,36,0,72,67.91,5032.85,1,Month-to-month,DSL,Credit card,No,0,0,0.11532753010635137,Low,Logistic Regression,1
+C00359,24,0,72,89.3,6380.26,2,One year,,Credit card,Yes,0,0,0.14002201229675915,Low,Logistic Regression,1
+C00693,72,1,64,80.4,5006.58,1,Month-to-month,Fiber optic,Credit card,Yes,0,0,0.24843603381112864,Low,Logistic Regression,1
+C00651,46,0,6,48.07,294.37,1,Month-to-month,DSL,Bank transfer,No,1,0,0.28749115494502625,Low,Logistic Regression,0
+C00943,71,1,70,101.69,7414.8,1,One year,DSL,Electronic check,Yes,0,0,0.08517477623192247,Low,Logistic Regression,1
+C01134,62,0,60,38.86,,2,Month-to-month,DSL,Credit card,Yes,0,0,0.10304650977705876,Low,Logistic Regression,1
+C00840,70,1,33,101.38,3236.26,1,One year,Fiber optic,Credit card,Yes,0,0,0.2547665938742069,Low,Logistic Regression,1
+C00079,51,0,1,111.61,105.03,1,One year,Fiber optic,Bank transfer,Yes,0,0,0.497973047121137,Medium,Logistic Regression,1
+C00009,30,0,21,51.02,1075.41,0,Month-to-month,DSL,Bank transfer,No,1,0,0.2256802052718003,Low,Logistic Regression,0
+C00694,72,1,52,27.12,1406.14,1,Two year,Fiber optic,Electronic check,Yes,0,0,0.04160433034294173,Low,Logistic Regression,1
+C00939,45,0,39,101.48,3773.05,2,Month-to-month,DSL,Electronic check,No,1,0,0.48235442540606016,Medium,Logistic Regression,0
+C01166,24,0,7,93.52,671.7,1,Month-to-month,DSL,Bank transfer,No,1,1,0.5423699916932802,Medium,Logistic Regression,1
+C01110,21,0,39,114.81,4226.79,2,One year,Fiber optic,Electronic check,Yes,1,1,0.5002728801281557,Medium,Logistic Regression,1
+C00130,55,0,25,41.06,1057.09,0,Month-to-month,Fiber optic,Bank transfer,Yes,0,0,0.2615130840252363,Low,Logistic Regression,1
+C01173,41,0,5,55.55,273.08,2,One year,DSL,Credit card,No,0,0,0.17022317144418098,Low,Logistic Regression,1
+C00195,73,1,16,108.47,1838.47,1,Month-to-month,,Credit card,Yes,1,1,0.649758627990393,High,Logistic Regression,1
+C00557,60,0,26,39.1,1077.48,2,Two year,DSL,Bank transfer,Yes,0,0,0.030971852316914066,Low,Logistic Regression,1
+C00407,43,0,11,121.45,1342.24,3,Month-to-month,DSL,Electronic check,No,1,1,0.784979461116556,High,Logistic Regression,1
+C01028,34,0,68,31.72,2283.62,3,Month-to-month,Fiber optic,Credit card,Yes,1,0,0.22252375090036836,Low,Logistic Regression,0
+C00935,44,0,32,75.42,,1,One year,Fiber optic,Credit card,No,1,0,0.1930692762055395,Low,Logistic Regression,0
+C00490,53,0,7,64.51,427.04,5,Month-to-month,,Credit card,No,0,1,0.7023196048794201,High,Logistic Regression,0
+C01112,32,0,5,32.87,168.2,2,Month-to-month,DSL,Credit card,No,1,0,0.3134101263771295,Medium,Logistic Regression,0
+C01049,57,0,12,63.82,773.6,1,Month-to-month,DSL,Credit card,Yes,1,0,0.3110713315953638,Medium,Logistic Regression,0
+C00535,51,0,63,111.66,7249.12,2,Month-to-month,Fiber optic,Bank transfer,Yes,1,0,0.382552883002794,Medium,Logistic Regression,0
+C01137,60,0,33,111.82,3674.05,4,One year,Fiber optic,Electronic check,No,1,1,0.5135073018084144,Medium,Logistic Regression,1
+C00577,71,1,24,96.27,2173.96,2,Month-to-month,DSL,Bank transfer,Yes,0,0,0.42562244087957896,Medium,Logistic Regression,1
+C00355,74,1,33,48.6,1564.87,2,Month-to-month,DSL,Electronic check,Yes,0,0,0.29473611082106593,Low,Logistic Regression,1
+C00277,45,0,36,68.67,2356.58,0,One year,Fiber optic,Credit card,No,0,0,0.1349549769476286,Low,Logistic Regression,1
+C01033,60,0,68,34.4,2248.09,1,Month-to-month,Fiber optic,Electronic check,No,0,0,0.18876259042146484,Low,Logistic Regression,1
+C01197,59,0,69,50.76,3610.34,2,Two year,Fiber optic,Bank transfer,No,0,0,0.026972461027358282,Low,Logistic Regression,1
+C00730,56,0,69,68.92,4543.56,6,Month-to-month,Fiber optic,Bank transfer,No,1,0,0.38989593193485894,Medium,Logistic Regression,0
+C00135,64,0,39,121.36,4735.2,1,Month-to-month,Fiber optic,Electronic check,Yes,1,1,0.6344737470207691,High,Logistic Regression,1
+C01138,39,0,59,61.96,3736.16,1,Month-to-month,Fiber optic,Electronic check,No,0,0,0.339903853148375,Medium,Logistic Regression,1
+C00116,51,0,22,93.04,2085.35,3,Month-to-month,Fiber optic,Electronic check,Yes,0,1,0.7519893975394396,High,Logistic Regression,0
+C00898,22,0,62,74.46,4525.5,3,One year,Fiber optic,Credit card,No,0,0,0.17331864441400546,Low,Logistic Regression,1
+C00026,55,0,70,114.03,8136.15,1,Month-to-month,DSL,Bank transfer,Yes,1,0,0.1701871305991813,Low,Logistic Regression,0
+C00653,30,0,33,75.02,2406.44,0,Two year,Fiber optic,Electronic check,Yes,1,0,0.13213547256866914,Low,Logistic Regression,0
+C00120,25,0,29,110.21,3322.04,0,Month-to-month,Fiber optic,Electronic check,No,1,1,0.6948395313264635,High,Logistic Regression,1
+C01025,65,1,29,114.84,3379.09,3,One year,Fiber optic,Credit card,No,1,0,0.41956247495623084,Medium,Logistic Regression,0
+C00395,60,0,51,108.41,5792.67,4,Month-to-month,DSL,Bank transfer,Yes,1,0,0.36346909608676137,Medium,Logistic Regression,0
+C00061,71,1,20,29.42,553.47,2,Two year,Fiber optic,Credit card,No,0,0,0.06195529686499775,Low,Logistic Regression,1
+C01014,36,0,9,73.24,622.25,1,One year,Fiber optic,Bank transfer,No,0,0,0.3017088622646343,Medium,Logistic Regression,1
+C00823,26,0,48,26.38,1203.46,6,Month-to-month,Fiber optic,Electronic check,Yes,0,1,0.5716632025417536,Medium,Logistic Regression,0
+C00942,42,0,64,68.43,4578.36,2,Month-to-month,Fiber optic,Electronic check,Yes,0,0,0.37922410409961677,Medium,Logistic Regression,1
+C00015,59,0,6,52.07,321.58,2,Month-to-month,DSL,,Yes,0,0,0.44565262361449975,Medium,Logistic Regression,1
+C00032,31,0,53,83.58,4278.95,4,Month-to-month,DSL,Credit card,Yes,1,0,0.35552122162583266,Medium,Logistic Regression,0
+C00772,75,1,67,121.95,7787.73,5,Month-to-month,Fiber optic,Electronic check,Yes,1,1,0.6579752758307373,High,Logistic Regression,1
+C00393,39,0,28,119.93,3428.95,3,One year,DSL,Electronic check,No,0,0,0.41557018263007467,Medium,Logistic Regression,1
+C00878,61,0,32,43.65,1419.61,2,One year,Fiber optic,Electronic check,Yes,0,0,0.19205784690770267,Low,Logistic Regression,1
+C00420,47,0,72,28.86,1975.41,2,One year,Fiber optic,Bank transfer,No,0,0,0.051462211979443416,Low,Logistic Regression,1
+C00400,36,0,51,51.47,2621.09,2,Month-to-month,DSL,Credit card,No,0,0,0.17644309935912392,Low,Logistic Regression,1
+C01043,42,0,33,61.89,2132.63,1,Month-to-month,Fiber optic,Credit card,Yes,0,0,0.3785093252449253,Medium,Logistic Regression,1
+C00002,63,0,35,80.09,2660.69,1,One year,Fiber optic,Electronic check,Yes,0,0,0.24611775316182294,Low,Logistic Regression,1
+C01053,47,0,18,62.89,1191.2,0,Month-to-month,Fiber optic,Electronic check,No,1,1,0.5145510700657773,Medium,Logistic Regression,1
+C00710,45,0,68,114.31,7664.78,0,Month-to-month,Fiber optic,Credit card,Yes,0,0,0.2953701789369382,Low,Logistic Regression,1
+C00016,63,0,9,77.19,713.19,2,Month-to-month,Fiber optic,Credit card,Yes,0,1,0.5891821828192829,Medium,Logistic Regression,0
+C00286,72,1,63,30.08,1923.19,0,Month-to-month,Fiber optic,Bank transfer,Yes,0,0,0.11620294068592991,Low,Logistic Regression,1
+C00985,52,0,46,77.65,3696.06,2,Month-to-month,Fiber optic,Electronic check,Yes,1,0,0.49891534217573164,Medium,Logistic Regression,0
+C00044,39,0,36,30.53,1039.54,5,Month-to-month,Fiber optic,Credit card,No,0,0,0.4374687966132794,Medium,Logistic Regression,1
+C00984,55,0,47,39.21,1940.41,1,Two year,DSL,Electronic check,Yes,0,0,0.02777627286886,Low,Logistic Regression,1
+C01051,47,0,37,78.39,2828.43,1,Month-to-month,Fiber optic,Credit card,No,0,0,0.39980179713495656,Medium,Logistic Regression,1
+C00751,73,1,66,120.19,7537.27,1,Two year,DSL,Electronic check,Yes,0,0,0.05501623173134959,Low,Logistic Regression,1
+C00005,43,0,47,27.66,1227.9,1,Month-to-month,DSL,Electronic check,Yes,0,0,0.17180728526263112,Low,Logistic Regression,1
+C00156,56,0,36,27.4,1032.58,0,Two year,DSL,Bank transfer,Yes,0,0,0.014458974098582274,Low,Logistic Regression,1
+C00198,25,0,48,116.57,5716.45,2,Month-to-month,DSL,Credit card,Yes,1,0,0.4167862677388863,Medium,Logistic Regression,0
+C00687,42,0,47,37.72,1798.11,2,One year,Fiber optic,Electronic check,Yes,0,0,0.15968319870477546,Low,Logistic Regression,1
+C00991,38,0,27,36.52,1025.74,1,One year,DSL,Bank transfer,Yes,0,0,0.06901744172959327,Low,Logistic Regression,1
+C01089,56,0,68,44.98,3207.59,2,Month-to-month,Fiber optic,Electronic check,No,0,0,0.25134124006503356,Low,Logistic Regression,1
+C01128,55,0,13,44.81,610.14,6,Month-to-month,Fiber optic,Electronic check,No,0,1,0.7306150300778128,High,Logistic Regression,0
+C00656,49,0,62,124.88,7398.74,1,Month-to-month,Fiber optic,Credit card,No,1,0,0.4001227665029777,Medium,Logistic Regression,0
+C00988,37,0,19,83.42,1636.88,1,Month-to-month,DSL,Bank transfer,No,1,0,0.38195682438621864,Medium,Logistic Regression,0
+C00081,72,1,54,60.87,3275.56,3,One year,DSL,Credit card,Yes,0,0,0.0716364820398048,Low,Logistic Regression,1
+C00684,73,1,61,99.92,5951.77,0,One year,,Electronic check,No,0,0,0.1566346637806507,Low,Logistic Regression,1
+C00731,60,0,7,89.4,593.46,0,Two year,Fiber optic,Electronic check,No,0,0,0.2117382448002827,Low,Logistic Regression,1
+C00133,24,0,31,78.65,2559.61,2,Two year,DSL,Electronic check,Yes,0,0,0.11891508795924796,Low,Logistic Regression,1
+C00342,35,0,18,49.08,845.22,1,Month-to-month,Fiber optic,Electronic check,Yes,0,1,0.5488717505848858,Medium,Logistic Regression,0
+C00458,55,0,63,109.67,7078.37,0,Month-to-month,DSL,Electronic check,No,0,0,0.2345296277710305,Low,Logistic Regression,1
+C00571,73,1,25,83.02,1999.07,2,Month-to-month,Fiber optic,Credit card,No,0,1,0.5250393472544734,Medium,Logistic Regression,0
+C00563,47,0,1,46.18,45.72,3,Month-to-month,Fiber optic,Electronic check,Yes,1,1,0.692084252597719,High,Logistic Regression,1
+C00203,47,0,22,121.88,2628.44,1,Month-to-month,,Electronic check,Yes,1,1,0.7785204671920933,High,Logistic Regression,1
+C00391,61,0,53,44.52,2233.88,2,One year,DSL,Electronic check,No,1,0,0.06812628864210703,Low,Logistic Regression,0
+C01015,48,0,9,117.24,1030.13,3,Month-to-month,Fiber optic,Electronic check,No,1,1,0.8715888527798066,High,Logistic Regression,1
+C00699,21,0,54,31.49,1757.64,4,Two year,DSL,Electronic check,Yes,0,0,0.05546018682780359,Low,Logistic Regression,1
+C00952,36,0,24,28.42,693.99,0,One year,Fiber optic,Credit card,Yes,0,0,0.10593831028442295,Low,Logistic Regression,1
+C00215,61,0,43,37.69,1541.72,2,Two year,Fiber optic,Credit card,Yes,0,0,0.04257639372955593,Low,Logistic Regression,1
+C00227,65,1,49,33.98,1684.68,1,Two year,DSL,Electronic check,Yes,0,0,0.026904960762169014,Low,Logistic Regression,1
+C00222,44,0,72,73.29,5026.94,3,One year,DSL,Credit card,No,0,0,0.06037744585805452,Low,Logistic Regression,1
+C01010,48,0,10,35.42,343.54,0,One year,DSL,Credit card,No,0,0,0.07136376374225269,Low,Logistic Regression,1
+C00165,42,0,40,71.17,2858.44,1,Month-to-month,DSL,Credit card,No,0,0,0.22388703923477796,Low,Logistic Regression,1
+C00422,58,0,1,76.89,74.75,3,Month-to-month,,Electronic check,No,1,1,0.7774571891922573,High,Logistic Regression,1
+C01054,73,1,37,83.75,3057.43,1,One year,Fiber optic,Credit card,Yes,0,0,0.18102261802551514,Low,Logistic Regression,1
+C00582,66,1,25,104.66,2556.88,1,Month-to-month,Fiber optic,Electronic check,No,0,1,0.692911660918119,High,Logistic Regression,0
+C00702,54,0,39,27.17,1046.41,0,Month-to-month,Fiber optic,Credit card,Yes,1,0,0.1791147564518257,Low,Logistic Regression,0
+C01017,40,0,33,36.4,1213.54,2,One year,,Electronic check,No,0,0,0.19883994173841757,Low,Logistic Regression,1
+C00830,20,0,25,84.35,2136.27,2,Month-to-month,Fiber optic,Credit card,No,0,1,0.6211521658808498,High,Logistic Regression,0
+C01144,67,1,54,53.81,2787.84,0,Month-to-month,Fiber optic,Electronic check,No,1,0,0.2769703144057402,Low,Logistic Regression,0
+C00497,25,0,34,43.85,1457.95,1,Month-to-month,DSL,Bank transfer,Yes,1,0,0.2061698791455604,Low,Logistic Regression,0
+C00300,20,0,61,91.25,5241.51,2,One year,DSL,Bank transfer,No,0,0,0.10054745756631127,Low,Logistic Regression,1
+C00268,38,0,28,47.86,1294.18,3,Month-to-month,Fiber optic,Electronic check,Yes,1,1,0.5804480488040332,Medium,Logistic Regression,1
+C00216,34,0,57,104.58,6307.58,1,Month-to-month,Fiber optic,Credit card,Yes,0,0,0.39993820149423015,Medium,Logistic Regression,1
+C00827,57,0,45,106.03,4753.8,0,One year,DSL,Electronic check,No,0,0,0.13421600055686173,Low,Logistic Regression,1
+C00568,33,0,34,32.41,1064.66,0,Month-to-month,DSL,Electronic check,No,0,0,0.20358337868800971,Low,Logistic Regression,1
+C01191,42,0,33,84.21,2885.27,2,Month-to-month,Fiber optic,Credit card,Yes,0,1,0.5195009378620792,Medium,Logistic Regression,0
+C00592,70,1,64,55.77,3509.05,0,Two year,Fiber optic,Bank transfer,No,0,0,0.023551257719643136,Low,Logistic Regression,1
+C00816,66,1,23,77.19,1759.03,2,Two year,Fiber optic,Credit card,No,0,0,0.130949471530248,Low,Logistic Regression,1
+C00101,66,1,55,46.45,2589.28,1,One year,Fiber optic,Electronic check,No,0,0,0.11644304601359919,Low,Logistic Regression,1
+C00106,63,0,49,117.75,5465.06,1,Month-to-month,Fiber optic,Credit card,No,1,0,0.4318497970296674,Medium,Logistic Regression,0
+C00070,45,0,4,74.37,312.1,3,One year,Fiber optic,Electronic check,Yes,1,1,0.5415529372617488,Medium,Logistic Regression,1
+C00869,44,0,24,50.88,1247.91,1,Month-to-month,Fiber optic,Bank transfer,Yes,1,0,0.37283900933456,Medium,Logistic Regression,0
+C00498,40,0,11,104.52,1176.15,2,Month-to-month,DSL,Electronic check,No,0,1,0.6908516959806665,High,Logistic Regression,0
+C00371,38,0,6,65.74,415.75,2,One year,Fiber optic,Credit card,No,1,0,0.33348486942934036,Medium,Logistic Regression,0
+C00217,23,0,46,79.57,3588.49,1,Month-to-month,,Credit card,Yes,0,0,0.42068027790950624,Medium,Logistic Regression,1
+C01092,44,0,24,95.82,2382.27,1,Two year,Fiber optic,Bank transfer,No,0,0,0.142123656354651,Low,Logistic Regression,1
+C00179,70,1,37,88.42,3189.64,1,Two year,DSL,Electronic check,Yes,0,0,0.07643844475480349,Low,Logistic Regression,1
+C00644,46,0,61,119.11,7638.37,3,Month-to-month,DSL,Credit card,Yes,0,0,0.32571904799185236,Medium,Logistic Regression,1
+C00041,28,0,37,111.03,4002.98,1,Month-to-month,Fiber optic,Credit card,Yes,0,1,0.5919042611005443,Medium,Logistic Regression,0
+C00472,64,0,41,86.89,3375.79,3,Two year,Fiber optic,Bank transfer,No,1,0,0.1011322925733066,Low,Logistic Regression,0
+C00792,44,0,32,92.42,2977.45,0,Month-to-month,Fiber optic,Bank transfer,No,1,0,0.4351533597927263,Medium,Logistic Regression,0
+C00817,21,0,30,52.96,1569.86,2,One year,Fiber optic,Bank transfer,No,0,0,0.20635653684444966,Low,Logistic Regression,1
+C01058,63,0,47,104.37,4670.78,1,Two year,DSL,Bank transfer,Yes,0,0,0.042164137259477256,Low,Logistic Regression,1
+C01031,46,0,46,58.9,2591.43,2,Two year,DSL,Bank transfer,No,0,0,0.03059596990851585,Low,Logistic Regression,1
+C00753,23,0,6,101.3,628.38,0,One year,DSL,Electronic check,Yes,0,0,0.3915339865973822,Medium,Logistic Regression,1
+C00410,19,0,10,68.25,715.77,7,One year,DSL,Electronic check,Yes,1,1,0.5769893291404455,Medium,Logistic Regression,1
+C00576,40,0,10,77.21,777.25,0,One year,Fiber optic,Electronic check,No,1,0,0.3688634265737502,Medium,Logistic Regression,0
+C00775,67,1,41,42.48,1650.84,2,Two year,Fiber optic,Credit card,Yes,0,0,0.053855177118794895,Low,Logistic Regression,1
+C00559,64,0,42,115.29,5044.73,3,One year,Fiber optic,Credit card,No,0,0,0.29062384931802404,Low,Logistic Regression,1
+C00056,21,0,7,110.24,783.68,3,Month-to-month,Fiber optic,Credit card,No,1,1,0.839982215815418,High,Logistic Regression,1
+C00478,20,0,31,69.12,2215.09,3,Two year,DSL,Bank transfer,No,0,0,0.07896211439452903,Low,Logistic Regression,1
+C00024,71,1,48,89.63,4137.57,1,One year,Fiber optic,Electronic check,Yes,0,0,0.23038219012283054,Low,Logistic Regression,1
+C00066,37,0,3,105.62,318.14,0,One year,Fiber optic,Bank transfer,No,0,0,0.4305977053235766,Medium,Logistic Regression,1
+C00075,58,0,55,37.81,2010.79,2,Month-to-month,DSL,Electronic check,No,0,0,0.16906526240030884,Low,Logistic Regression,1
+C00825,54,0,6,70.65,419.59,2,Two year,DSL,Electronic check,Yes,0,0,0.13929508740594707,Low,Logistic Regression,1
+C00396,68,1,12,93.13,1056.42,3,Month-to-month,,Bank transfer,No,1,1,0.700995955353435,High,Logistic Regression,1
+C00343,54,0,7,61.08,,0,Month-to-month,Fiber optic,Electronic check,No,0,1,0.5111392525752662,Medium,Logistic Regression,0
+C00305,49,0,44,106.21,4664.31,2,Month-to-month,Fiber optic,Electronic check,No,0,1,0.6209844040778993,High,Logistic Regression,0
+C01108,70,1,12,,821.94,2,Month-to-month,DSL,Electronic check,No,1,1,0.5153358389515632,Medium,Logistic Regression,1
+C00633,43,0,43,70.06,2901.69,2,One year,Fiber optic,Credit card,No,0,0,0.17110437897913827,Low,Logistic Regression,1
+C00378,61,0,58,109.78,6410.76,1,Month-to-month,Fiber optic,Electronic check,No,1,0,0.45165927080990886,Medium,Logistic Regression,0
+C00638,35,0,22,68.19,1526.59,4,Month-to-month,DSL,Electronic check,No,1,1,0.5790826552374975,Medium,Logistic Regression,1
+C00175,58,0,64,122.44,8006.13,0,Two year,DSL,Bank transfer,No,0,0,0.026882982221272205,Low,Logistic Regression,1
+C00841,35,0,21,53.48,1119.37,1,Month-to-month,DSL,Credit card,Yes,0,0,0.2769337331959538,Low,Logistic Regression,1
+C00361,67,1,21,124.88,2635.9,2,One year,DSL,Bank transfer,No,1,0,0.2967591404839615,Low,Logistic Regression,0
+C00279,22,0,17,73.63,1318.08,3,Month-to-month,DSL,Electronic check,No,1,1,0.6159354197989255,High,Logistic Regression,1
+C00742,62,0,19,70.49,1365.1,1,Month-to-month,DSL,Electronic check,Yes,0,0,0.3936485294984627,Medium,Logistic Regression,1
+C00211,33,0,5,108.0,547.8,1,One year,Fiber optic,Bank transfer,No,0,0,0.4894524165155136,Medium,Logistic Regression,1
+C00874,26,0,25,110.55,2652.61,2,Month-to-month,DSL,Electronic check,No,1,1,0.6629550239045533,High,Logistic Regression,1
+C00280,23,0,30,72.79,2287.62,1,Two year,Fiber optic,Bank transfer,Yes,0,0,0.11063848936846316,Low,Logistic Regression,1
+C00315,32,0,18,114.47,2161.15,1,Month-to-month,Fiber optic,Electronic check,No,1,1,0.7939859977647137,High,Logistic Regression,1
+C01081,71,1,55,67.02,3779.65,2,One year,DSL,Credit card,Yes,0,0,0.0628696160966888,Low,Logistic Regression,1
+C00766,63,0,54,32.5,1653.73,3,Two year,Fiber optic,Bank transfer,Yes,0,0,0.0362812929996177,Low,Logistic Regression,1
+C01119,60,0,62,74.63,4662.19,2,Month-to-month,Fiber optic,Electronic check,Yes,0,0,0.3691016530623956,Medium,Logistic Regression,1
+C00112,63,0,26,117.39,2929.87,2,One year,DSL,Electronic check,Yes,0,0,0.3252090666706764,Medium,Logistic Regression,1
+C00434,26,0,64,94.04,6342.54,3,Month-to-month,DSL,Credit card,No,0,0,0.27289632514677015,Low,Logistic Regression,1
+C01013,33,0,44,112.25,5114.53,1,Two year,DSL,Credit card,Yes,0,0,0.0694162889030131,Low,Logistic Regression,1
+C00692,64,0,18,100.93,1717.98,0,One year,Fiber optic,Credit card,No,0,0,0.2619007831628527,Low,Logistic Regression,1
+C00344,48,0,41,42.64,1847.88,1,Two year,Fiber optic,Credit card,Yes,0,0,0.04423114716627127,Low,Logistic Regression,1
+C00023,29,0,70,114.45,8313.88,3,One year,DSL,Credit card,No,0,0,0.11442618684844323,Low,Logistic Regression,1
+C00134,50,0,59,121.54,7235.17,4,Month-to-month,DSL,Electronic check,No,0,0,0.49663937551396536,Medium,Logistic Regression,1
+C00614,40,0,36,48.71,1697.83,1,Two year,Fiber optic,Credit card,Yes,0,0,0.05946533562620539,Low,Logistic Regression,1
+C00037,67,1,1,45.7,43.2,1,Month-to-month,DSL,Bank transfer,No,1,0,0.29439011518681846,Low,Logistic Regression,0
+C00619,22,0,10,,774.0,1,Two year,Fiber optic,Credit card,No,1,0,0.17234174114818845,Low,Logistic Regression,0
+C00152,35,0,29,108.77,3085.77,1,Month-to-month,,Credit card,No,1,1,0.609224146084368,High,Logistic Regression,1
+C00169,38,0,70,43.85,3243.24,0,Two year,Fiber optic,Electronic check,No,0,0,0.032785728100449656,Low,Logistic Regression,1
+C00191,57,0,23,118.59,2642.82,1,Two year,DSL,Electronic check,No,1,0,0.15698280615825544,Low,Logistic Regression,0
+C01012,64,0,56,70.54,4092.79,3,One year,,Bank transfer,Yes,0,0,0.12623967008695317,Low,Logistic Regression,1
+C00504,68,1,15,88.82,1386.14,2,One year,,Bank transfer,No,0,0,0.33985304347319123,Medium,Logistic Regression,1
+C01080,66,1,49,89.84,4320.29,3,Month-to-month,Fiber optic,Bank transfer,Yes,1,0,0.4652805512450999,Medium,Logistic Regression,0
+C00172,24,0,25,119.73,3098.92,0,Two year,Fiber optic,Credit card,Yes,1,0,0.20976974991124836,Low,Logistic Regression,0
+C00732,42,0,35,86.04,3189.73,1,Month-to-month,Fiber optic,Electronic check,Yes,0,1,0.5777000118302597,Medium,Logistic Regression,0
+C00871,45,0,14,110.95,1471.98,3,Month-to-month,,Bank transfer,Yes,1,1,0.7730645913635225,High,Logistic Regression,1
+C00389,69,1,63,54.63,3615.5,1,Month-to-month,DSL,Credit card,Yes,0,0,0.10691514147229825,Low,Logistic Regression,1
+C00450,35,0,61,105.27,6430.36,3,One year,DSL,Electronic check,Yes,0,0,0.19220115318112652,Low,Logistic Regression,1
+C01120,47,0,56,116.92,6337.45,0,Month-to-month,DSL,Bank transfer,Yes,0,0,0.2280667805728141,Low,Logistic Regression,1
+C00598,63,0,14,53.98,753.15,1,Month-to-month,Fiber optic,Bank transfer,Yes,0,0,0.3933992112816751,Medium,Logistic Regression,1
+C00057,50,0,16,100.43,1521.17,2,One year,Fiber optic,Electronic check,Yes,1,1,0.5210887827791532,Medium,Logistic Regression,1
+C00707,19,0,22,69.29,1561.88,3,One year,,Bank transfer,Yes,0,0,0.35241522596203045,Medium,Logistic Regression,1
+C00043,58,0,70,61.08,4226.17,1,Month-to-month,Fiber optic,Bank transfer,No,0,0,0.16234395068683447,Low,Logistic Regression,1
+C01016,66,1,29,33.78,970.55,1,One year,Fiber optic,Bank transfer,Yes,0,0,0.10831093954220675,Low,Logistic Regression,1
+C00236,60,0,8,122.57,965.21,1,Month-to-month,,Electronic check,No,1,1,0.8180994158444779,High,Logistic Regression,1
+C00728,23,0,10,96.14,933.88,0,Two year,Fiber optic,Electronic check,No,0,0,0.2952243794649588,Low,Logistic Regression,1
+C00051,62,0,18,34.98,596.14,1,One year,,Bank transfer,No,0,0,0.11549487349224931,Low,Logistic Regression,1
+C00800,44,0,21,77.01,1596.65,0,Month-to-month,Fiber optic,Electronic check,Yes,0,1,0.5784978804783992,Medium,Logistic Regression,0
+C00712,48,0,64,42.86,2732.49,3,Month-to-month,DSL,Credit card,Yes,0,0,0.1368045454528115,Low,Logistic Regression,1
+C00691,75,1,14,47.79,635.64,2,Two year,Fiber optic,Electronic check,No,0,0,0.13875781391738115,Low,Logistic Regression,1
+C00328,21,0,10,72.84,742.02,1,Month-to-month,DSL,Electronic check,No,0,1,0.5595647037280982,Medium,Logistic Regression,0
+C00126,51,0,14,112.88,1608.09,5,Month-to-month,Fiber optic,Electronic check,Yes,1,1,0.8912495075734226,High,Logistic Regression,1
+C00548,52,0,28,78.16,2285.42,4,Month-to-month,DSL,Credit card,Yes,0,0,0.430640853446914,Medium,Logistic Regression,1
+C00304,70,1,24,67.51,1694.83,2,One year,Fiber optic,Electronic check,Yes,0,0,0.3203668235282805,Medium,Logistic Regression,1
+C00982,59,0,18,121.76,2249.91,1,Month-to-month,Fiber optic,Credit card,No,1,1,0.6731117524694586,High,Logistic Regression,1
+C00260,52,0,38,62.83,2426.24,1,Month-to-month,Fiber optic,Bank transfer,No,0,0,0.31385198804036507,Medium,Logistic Regression,1
+C00345,70,1,17,71.75,1259.42,3,Month-to-month,Fiber optic,Electronic check,No,0,1,0.6909297095203331,High,Logistic Regression,0
+C00831,33,0,41,27.18,1177.51,3,Month-to-month,,Credit card,Yes,0,0,0.3257290783505685,Medium,Logistic Regression,1
+C00110,59,0,62,119.55,6967.88,1,Month-to-month,DSL,Electronic check,Yes,0,0,0.319665816931726,Medium,Logistic Regression,1
+C00794,66,1,47,32.12,1586.58,1,One year,,Bank transfer,Yes,0,0,0.07373724474466277,Low,Logistic Regression,1
+C00846,19,0,72,29.23,2199.14,3,Month-to-month,DSL,Electronic check,Yes,0,0,0.19404034907388587,Low,Logistic Regression,1
+C00814,35,0,67,69.11,4668.67,3,Two year,DSL,Electronic check,No,0,0,0.04708671548000632,Low,Logistic Regression,1
+C00456,50,0,17,65.2,1042.26,0,Month-to-month,DSL,Credit card,Yes,0,0,0.2658631813292272,Low,Logistic Regression,1
+C00894,74,1,15,46.38,714.47,1,Month-to-month,DSL,Electronic check,Yes,1,0,0.3296090654592737,Medium,Logistic Regression,0
+C00225,60,0,19,61.16,1093.98,1,Two year,,Bank transfer,Yes,1,0,0.0834118694733104,Low,Logistic Regression,0
+C00121,44,0,9,74.64,700.94,1,One year,Fiber optic,Electronic check,No,0,0,0.4014526477161441,Medium,Logistic Regression,1
+C00029,50,0,12,118.55,1446.23,2,Two year,DSL,Electronic check,Yes,1,0,0.260567042244413,Low,Logistic Regression,0
+C00961,27,0,59,69.82,4251.15,4,One year,DSL,Electronic check,No,0,0,0.16238578609605003,Low,Logistic Regression,1
+C01178,29,0,10,85.21,840.75,1,Month-to-month,DSL,Electronic check,No,0,1,0.5955975233331758,Medium,Logistic Regression,0
+C00263,36,0,4,43.28,177.8,1,Month-to-month,DSL,Bank transfer,No,0,0,0.3002498798217429,Medium,Logistic Regression,1
+C00826,24,0,35,64.41,2256.85,2,One year,Fiber optic,Bank transfer,No,0,0,0.21230922754684287,Low,Logistic Regression,1
+C00035,69,1,46,46.41,2037.72,0,One year,Fiber optic,Bank transfer,Yes,0,0,0.07503955420265825,Low,Logistic Regression,1
+C00493,61,0,48,49.67,2507.37,2,Month-to-month,DSL,Bank transfer,No,0,0,0.1400334633671936,Low,Logistic Regression,1
+C00686,64,0,13,58.07,799.24,1,Month-to-month,DSL,,Yes,1,0,0.3695901973117057,Medium,Logistic Regression,0
+C00745,64,0,28,107.44,2846.68,3,Month-to-month,DSL,Credit card,Yes,0,0,0.47718765485659576,Medium,Logistic Regression,1
+C00301,39,0,39,92.19,3547.12,1,Month-to-month,Fiber optic,Electronic check,No,1,1,0.5787166511829213,Medium,Logistic Regression,1
+C00981,52,0,51,103.47,5207.61,3,One year,Fiber optic,Electronic check,Yes,0,0,0.33976876458839467,Medium,Logistic Regression,1
+C00973,46,0,72,75.27,5677.33,2,Month-to-month,Fiber optic,Electronic check,No,0,0,0.3330860624036334,Medium,Logistic Regression,1
+C01095,37,0,52,54.91,,5,Two year,DSL,Credit card,No,0,0,0.05373175114646057,Low,Logistic Regression,1
+C00723,67,1,60,72.72,4570.62,1,Month-to-month,,Credit card,Yes,0,0,0.25175129915843086,Low,Logistic Regression,1
+C00068,40,0,27,122.86,3271.79,3,Month-to-month,DSL,Electronic check,Yes,1,1,0.7150283360914688,High,Logistic Regression,1
+C00388,66,1,6,80.7,485.28,0,Month-to-month,DSL,Bank transfer,No,0,0,0.3741640076978851,Medium,Logistic Regression,1
+C00896,53,0,57,59.27,3506.73,1,Month-to-month,DSL,Electronic check,Yes,0,0,0.18876762177281428,Low,Logistic Regression,1
